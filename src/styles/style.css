@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #00D2FF;
+    --primary-glow: rgba(0, 210, 255, 0.4);
+    --secondary: #3A86FF;
+    --bg-dark: #050505;
+    --bg-card: rgba(255, 255, 255, 0.03);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --text-main: #FFFFFF;
+    --text-muted: #94A3B8;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: center top;
+}
+
+@layer utilities {
+    .text-gradient {
+        background: linear-gradient(135deg, #FFF 0%, #94A3B8 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .text-primary-gradient {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+@layer components {
+    .modern-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 32px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .modern-card:hover {
+        border-color: rgba(255, 255, 255, 0.2);
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .btn-primary {
+        @apply bg-white text-black px-8 py-3.5 rounded-full font-bold border-none cursor-pointer transition-all duration-300 inline-flex items-center justify-center;
+        background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        font-family: var(--font-body);
+        box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    .btn-primary:hover {
+        @apply -translate-y-0.5;
+        box-shadow: 0 10px 30px var(--primary-glow);
+    }
+
+    .btn-secondary {
+        @apply bg-white/5 text-white border px-8 py-3.5 rounded-full font-semibold cursor-pointer inline-flex items-center justify-center transition-all duration-300;
+        border-color: var(--border-color);
+    }
+
+    .btn-secondary:hover {
+        @apply bg-white/10;
+        border-color: #fff;
+    }
+
+    .hero-glow {
+        @apply absolute w-[600px] h-[600px] -translate-x-1/2 -translate-y-1/2 left-1/2 top-1/2 -z-10 pointer-events-none;
+        background: radial-gradient(circle, rgba(0, 210, 255, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    }
+}
