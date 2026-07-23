@@ -145,7 +145,7 @@ export const FeatureDeepDive = () => {
                             <div className="flex justify-between items-end mb-8">
                                 <div>
                                     <div className="text-sm text-white/40 uppercase font-bold mb-1">Gross Volume</div>
-                                    <div className="text-4xl font-bold">$482,900.00</div>
+                                    <div className="text-2xl sm:text-4xl font-bold">$482,900.00</div>
                                 </div>
                                 <div className="text-green-400 bg-green-400/10 px-3 py-1 rounded-full text-sm font-bold">+24%</div>
                             </div>

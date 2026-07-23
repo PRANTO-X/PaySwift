@@ -62,12 +62,12 @@ export const StatsSection = () => (
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: i * 0.1 }}
-                        className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 transition-colors group"
+                        className="p-4 md:p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 transition-colors group"
                     >
                         <div className="mb-4 p-3 bg-white/5 rounded-2xl w-fit group-hover:scale-110 transition-transform duration-300">
                             <stat.icon className="text-primary" size={24} />
                         </div>
-                        <div className="text-4xl md:text-5xl font-bold mb-2 text-white tracking-tight">{stat.value}</div>
+                        <div className="text-2xl md:text-5xl font-bold mb-2 text-white tracking-tight">{stat.value}</div>
                         <div className="text-muted font-medium">{stat.label}</div>
                     </motion.div>
                 ))}

@@ -19,7 +19,7 @@ const Hero = () => {
                         <span className="text-sm font-medium tracking-wide">New: Virtual Card Issuing</span>
                     </div>
 
-                    <h1 className="text-6xl md:text-8xl font-bold leading-tight mb-8 tracking-tight">
+                    <h1 className="text-5xl sm:text-6xl md:text-8xl font-bold leading-tight mb-8 tracking-tight">
                         Payments infrastructure <br />
                         <span className="text-primary-gradient">for the internet</span>
                     </h1>
